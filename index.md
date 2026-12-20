@@ -15,7 +15,7 @@ The United States is built in, and 177 more countries are a free download each. 
 - **Full histories, offline** — thousands of road articles ship with the app: route descriptions, junction lists, and how each highway came to be. Roads without an article still get a card with their length, their two ends, and the roads they meet.
 - **Ask about roads** — ask a question in plain language and get an answer drawn from the articles on your phone, worked out on your iPhone rather than a server. Needs a device with Apple Intelligence.
 - **Your Passport** — the roads you've driven fill in on a wall of shields. Browse it by country, and let it log routes for you as you drive, if you turn that on.
-- **You're on** — a sign at the top of the map shows the road you're on and the town you're in, and with logging on, the Lock Screen and Dynamic Island show it too.
+- **You're on** — a sign at the top of the map shows the road you're on and the town you're in, and with logging on, the Lock Screen and Dynamic Island show it too. If you choose, it can appear when you start driving, even with the app closed.
 - **Historic roads & trails** — an optional layer for the Oregon Trail, the Camino Real, and the named old roads that came before the numbers.
 - **No accounts, no ads, no tracking, no subscriptions.**
 
@@ -31,7 +31,7 @@ No. There is no sign-up and no login. Your Passport syncs between your own devic
 The United States is built in. 178 countries in all are available, each downloaded separately from Settings → Regions. Coverage varies: road data comes from OpenStreetMap, so some countries are more complete than others, and a few still show plain shields where we haven't found what the real signs look like.
 
 **Does it work without a connection?**
-Yes, for the United States and any country you've downloaded: the map, the tapping, the route overviews, and the bundled articles all work offline. A connection is needed to download a country, to read an article that isn't stored offline, and to look up street and town names.
+Yes, for the United States and any country you've downloaded: the map, the tapping, the route overviews, and the bundled articles all work offline. A connection is needed to download a country, to read an article that isn't stored offline, to look up street and town names, and to start the Live Activity with the app closed.
 
 **Is it a navigation app?**
 No, deliberately. No turn-by-turn, no traffic, no route planning. The road geometry comes from OpenStreetMap and is not suitable for navigation.
